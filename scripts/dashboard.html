@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lietuvių kalba · Lithuanian writing desk</title>
+<style>
+:root{color-scheme:light;--ink:#172e29;--paper:#fbf9f2;--line:#c5cec2;--green:#18483d}
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,header>div,nav{max-width:65rem;margin:auto;padding:1.2rem clamp(1.1rem,5vw,4rem)}header{background:var(--green);color:#faf4db;border-bottom:.45rem solid #dab953}header>div{padding-block:3rem}h1,h2,summary{font-family:"Source Serif 4",Georgia,serif}h1{font-size:clamp(3rem,8vw,5.6rem);line-height:1;margin:0}header p{max-width:43rem;margin-bottom:0;font-size:1.15rem}nav{display:flex;flex-wrap:wrap;gap:1.7rem;border-bottom:1px solid var(--line)}a{color:#155447;text-underline-offset:.2em}h2{font-size:2rem;margin:1.2rem 0 .4rem}section{margin-bottom:2.5rem}details{border-bottom:1px solid var(--line)}summary{padding:.8rem .35rem;cursor:pointer;font-size:1.18rem}details[open] summary{font-weight:bold}.body{max-width:74ch;padding:0 .6rem 1rem}.body h2{font-size:1.35rem}.body blockquote{margin:1rem 0;border-left:.22rem solid #c7a64e;padding-left:1rem}.body a{overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #aa6b19;outline-offset:3px}
+</style>
+<header><div><h1 lang="lt">Lietuvių kalba</h1><p>A writing desk for Lithuanian. Choose a workflow, investigate a construction, or follow a correction back to its source.</p></div></header>
+<nav aria-label="Sections"><!-- navigation --></nav><main><!-- articles --></main>
+<script>
+function revealTarget() {
+  const panel = document.getElementById(location.hash.slice(1));
+  if (panel instanceof HTMLDetailsElement) { panel.open = true; panel.scrollIntoView(); }
+}
+addEventListener('hashchange', revealTarget);
+revealTarget();
+</script></html>

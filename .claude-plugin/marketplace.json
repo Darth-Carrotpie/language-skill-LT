@@ -1,0 +1,14 @@
+{
+  "name": "lithuanian-language",
+  "owner": {
+    "name": "Darth-Carrotpie"
+  },
+  "plugins": [
+    {
+      "name": "lithuanian",
+      "source": "./",
+      "description": "Lithuanian writing, translation and language audits."
+    }
+  ],
+  "description": "Writing and auditing Lithuanian"
+}
