@@ -1,5 +1,7 @@
 # Lithuanian language skill
 
+<img src="assets/weave.svg" width="100%" alt="Loose threads coming together into the diamond pattern of a Lithuanian woven sash">
+
 Write, translate and review Lithuanian in Codex or Claude Code. The skill has five workflows for documents, chat, social posts, localization and language audits. Each opens on demand. A shared grammar guide and source guide support decisions about inflection, audience and terminology.
 
 **[Browse the HTML dashboard](index.html)** · **[Read the wiki on GitHub](wiki/index.md)** · **[Open the skill](skills/lithuanian/SKILL.md)**
@@ -37,6 +39,8 @@ Start a new chat after installation. To test a local checkout, substitute its ab
 | Audit | Patikrink „Ačiū Rasa už pagalbą“. Paaiškink taisymą ir nurodyk skyrybos taisyklę. |
 
 ## Research and maintenance
+
+<img src="assets/sodas.svg" width="240" align="right" alt="A sodas, the Lithuanian straw mobile, drawn as linked octahedra around an amber core">
 
 The [research index](wiki/research/index.md) maps questions to articles. Each article links to collected excerpts and provenance in [raw/lithuanian](raw/lithuanian). Lithuanian sample sentences are editorial examples unless identified as source material. For a live audit, look up the exact term, construction, or dated usage in the linked source.
 
